@@ -1,5 +1,7 @@
 # Alex: Artificial Critical Thinking for GitHub Copilot
 
+> **Note:** Part of the Alex ACT family. The current flagship release is [Alex_ACT_ONE](https://github.com/fabioc-aloha/Alex_ACT_ONE).
+
 > [!IMPORTANT]
 > **Deprecated and no longer maintained.** This VS Code Extension and its
 > Edition-fetch delivery path receive no new brain fixes, host compatibility
